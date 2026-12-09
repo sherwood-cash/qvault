@@ -80,8 +80,8 @@ Deploy block: 133302816. Merkle depth: 26. Empty root:
   accounts (ECDSA on secp256k1).
 - **Keys.** qVault keys are derived with HKDF-SHA256 from a 24-word seed phrase made in the user's
   browser, not from a wallet signature. Whoever has the 24 words can spend the notes.
-- **Reviews.** The underlying Plonky3 library was audited by Least Authority (2024). qVault's own
-  contracts and verifier have had an internal AI-assisted review and differential testing of the
-  Solidity verifier against the Rust verifier, but **no external audit yet**.
+- **Reviews.** The underlying Plonky3 library was audited by Least Authority (2024). **The qVault
+  verifier has not been audited yet.** The Solidity verifier is differentially tested against the
+  Rust verifier on valid and corrupted proofs.
 
 More: [sherwood.cash/docs/qvault](https://sherwood.cash/docs/qvault)
