@@ -74,7 +74,8 @@ Deploy block: 133302816. Merkle depth: 26. Empty root:
 
 - **Upgradeable.** The proxy owner, `0x93080bdF26050307d410d372640D4398397E0A6E`, can replace the
   implementation and with it the verifier, so it could move every asset. It is an ECDSA key, so it is
-  not quantum-safe. Plan: a timelock, then a hash-based admin check or no upgrades after the beta.
+  not quantum-safe, but there is no immediate quantum risk to it: the upgrade path exists only for
+  the beta, and once the product is tested the owner role will be renounced (immutable code).
 - **Wallets are not quantum-safe.** Deposits come from, and withdrawals go to, ordinary Ethereum
   accounts (ECDSA on secp256k1).
 - **Keys.** qVault keys are derived with HKDF-SHA256 from a 24-word seed phrase made in the user's
